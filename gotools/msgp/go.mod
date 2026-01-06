@@ -1,6 +1,8 @@
 module github.com/rancher/steve/gotools/msgp
 
-go 1.24.4
+go 1.25.0
+
+toolchain go1.25.4
 
 tool github.com/tinylib/msgp
 
